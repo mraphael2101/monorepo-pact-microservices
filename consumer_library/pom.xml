@@ -96,16 +96,6 @@
 	<build>
 		<plugins>
 		
-		<plugin>
-        <groupId>au.com.dius.pact.provider</groupId>
-        <artifactId>maven</artifactId>
-        <version>4.1.11</version>
-        <configuration>
-        <pactBrokerUrl>https://rahulshettyacademy.pactflow.io/</pactBrokerUrl>
-        <pactBrokerToken>DU4SAEwbk3UXXTr05cF1Kg</pactBrokerToken>
-        </configuration>
-      </plugin>
-		
 			<plugin>
 				<groupId>org.springframework.boot</groupId>
 				<artifactId>spring-boot-maven-plugin</artifactId>

@@ -1,0 +1,87 @@
+2026-12-26 15:26:36.531  INFO 19679 --- [main] c.rahulshettyacademy.CoursesApplication  : Starting CoursesApplication using Java 21.0.2 on Marks-MacBook-Pro.local with PID 19679 (/Users/markr/Documents/workspaces/java/pact-microservices/provider_courses/target/classes started by markr in /Users/markr/Documents/workspaces/java/pact-microservices/provider_courses)
+2026-12-26 15:26:36.531  INFO 19679 --- [main] c.rahulshettyacademy.CoursesApplication  : No active profile set, falling back to default profiles: default
+2026-12-26 15:26:36.767  INFO 19679 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26 15:26:36.784  INFO 19679 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 14 ms. Found 1 JPA repository interfaces.
+2026-12-26 15:26:36.958  INFO 19679 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8181 (http)
+2026-12-26 15:26:36.962  INFO 19679 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26 15:26:36.962  INFO 19679 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.55]
+2026-12-26 15:26:37.012  INFO 19679 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-26 15:26:37.013  INFO 19679 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 404 ms
+2026-12-26 15:26:37.076  INFO 19679 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-26 15:26:37.097  INFO 19679 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.1.Final
+2026-12-26 15:26:37.153  INFO 19679 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-26 15:26:37.184  INFO 19679 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26 15:26:37.186  WARN 19679 --- [main] com.zaxxer.hikari.util.DriverDataSource  : Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2026-12-26 15:26:37.311  INFO 19679 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26 15:26:37.317  INFO 19679 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5InnoDBDialect
+2026-12-26 15:26:37.491  INFO 19679 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-26 15:26:37.494  INFO 19679 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26 15:26:37.577  WARN 19679 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26 15:26:37.679  INFO 19679 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8181 (http) with context path ''
+2026-12-26 15:26:37.683  INFO 19679 --- [main] c.rahulshettyacademy.CoursesApplication  : Started CoursesApplication in 1.279 seconds (JVM running for 1.411)
+2026-12-26 15:28:48.223  INFO 20008 --- [main] c.rahulshettyacademy.CoursesApplication  : Starting CoursesApplication using Java 27.0.1.1 on Marks-MacBook-Pro.local with PID 20008 (/Users/markr/Documents/workspaces/java/pact-microservices/provider_courses/target/classes started by markr in /Users/markr/Documents/workspaces/java/pact-microservices/provider_courses)
+2026-12-26 15:28:48.223  INFO 20008 --- [main] c.rahulshettyacademy.CoursesApplication  : No active profile set, falling back to default profiles: default
+2026-12-26 15:28:48.410  INFO 20008 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26 15:28:48.421  INFO 20008 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 9 ms. Found 1 JPA repository interfaces.
+2026-12-26 15:28:48.558  INFO 20008 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 8181 (http)
+2026-12-26 15:28:48.561  INFO 20008 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26 15:28:48.561  INFO 20008 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.55]
+2026-12-26 15:28:48.610  INFO 20008 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-26 15:28:48.610  INFO 20008 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 329 ms
+2026-12-26 15:28:48.653  INFO 20008 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-26 15:28:48.663  INFO 20008 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.1.Final
+2026-12-26 15:28:48.704  INFO 20008 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-26 15:28:48.725  INFO 20008 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26 15:28:48.726  WARN 20008 --- [main] com.zaxxer.hikari.util.DriverDataSource  : Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2026-12-26 15:28:48.863  INFO 20008 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26 15:28:48.867  INFO 20008 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5InnoDBDialect
+2026-12-26 15:28:48.986  INFO 20008 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-26 15:28:48.988  INFO 20008 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26 15:28:49.055  WARN 20008 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26 15:28:49.130  INFO 20008 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 8181 (http) with context path ''
+2026-12-26 15:28:49.132  INFO 20008 --- [main] c.rahulshettyacademy.CoursesApplication  : Started CoursesApplication in 1.028 seconds (JVM running for 1.16)
+2026-12-26 15:29:25.952  INFO 20008 --- [http-nio-8181-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26 15:29:25.952  INFO 20008 --- [http-nio-8181-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-26 15:29:25.953  INFO 20008 --- [http-nio-8181-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 1 ms
+2026-12-26 15:30:56.535  INFO 20502 --- [main] c.r.Courses.PactProviderTest             : Starting PactProviderTest using Java 27.0.1.1 on Marks-MacBook-Pro.local with PID 20502 (started by markr in /Users/markr/Documents/workspaces/java/pact-microservices/provider_courses)
+2026-12-26 15:30:56.535  INFO 20502 --- [main] c.r.Courses.PactProviderTest             : No active profile set, falling back to default profiles: default
+2026-12-26 15:30:56.734  INFO 20502 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-26 15:30:56.749  INFO 20502 --- [main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 13 ms. Found 1 JPA repository interfaces.
+2026-12-26 15:30:56.950  INFO 20502 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 0 (http)
+2026-12-26 15:30:56.952  INFO 20502 --- [main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-26 15:30:56.953  INFO 20502 --- [main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.55]
+2026-12-26 15:30:57.013  INFO 20502 --- [main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-26 15:30:57.013  INFO 20502 --- [main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 415 ms
+2026-12-26 15:30:57.088  INFO 20502 --- [main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-26 15:30:57.102  INFO 20502 --- [main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 5.6.1.Final
+2026-12-26 15:30:57.143  INFO 20502 --- [main] o.hibernate.annotations.common.Version   : HCANN000001: Hibernate Commons Annotations {5.1.2.Final}
+2026-12-26 15:30:57.167  INFO 20502 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-26 15:30:57.168  WARN 20502 --- [main] com.zaxxer.hikari.util.DriverDataSource  : Registered driver with driverClassName=com.mysql.jdbc.Driver was not found, trying direct instantiation.
+2026-12-26 15:30:57.299  INFO 20502 --- [main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-26 15:30:57.303  INFO 20502 --- [main] org.hibernate.dialect.Dialect            : HHH000400: Using dialect: org.hibernate.dialect.MySQL5InnoDBDialect
+2026-12-26 15:30:57.445  INFO 20502 --- [main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000490: Using JtaPlatform implementation: [org.hibernate.engine.transaction.jta.platform.internal.NoJtaPlatform]
+2026-12-26 15:30:57.448  INFO 20502 --- [main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26 15:30:57.538  WARN 20502 --- [main] JpaBaseConfiguration$JpaWebConfiguration : spring.jpa.open-in-view is enabled by default. Therefore, database queries may be performed during view rendering. Explicitly configure spring.jpa.open-in-view to disable this warning
+2026-12-26 15:30:57.707  INFO 20502 --- [main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 51481 (http) with context path ''
+2026-12-26 15:30:57.711  INFO 20502 --- [main] c.r.Courses.PactProviderTest             : Started PactProviderTest in 1.275 seconds (JVM running for 1.774)
+2026-12-26 15:30:57.736  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'Course Appium does not exist':SETUP
+2026-12-26 15:30:57.837  INFO 20502 --- [http-nio-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-26 15:30:57.837  INFO 20502 --- [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-26 15:30:57.837  INFO 20502 --- [http-nio-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 0 ms
+2026-12-26 15:30:57.879  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-26 15:30:57.880  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   :     Get the Appium course details
+2026-12-26 15:30:57.880  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   :     getting all courses details
+2026-12-26 15:30:57.880  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'Course Appium does not exist':TEARDOWN
+2026-12-26 15:30:57.896  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'Course Appium exist':SETUP
+2026-12-26 15:30:57.927  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   : Not all of the 3 were verified. The following were missing:
+2026-12-26 15:30:57.927  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   :     getting all courses details
+2026-12-26 15:30:57.927  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'Course Appium exist':TEARDOWN
+2026-12-26 15:30:57.929  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'courses exist':SETUP
+2026-12-26 15:30:57.964  WARN 20502 --- [main] a.c.d.p.p.DefaultTestResultAccumulator   : Skipping publishing of verification results as it has been disabled (pact.verifier.publishResults is not 'true')
+2026-12-26 15:30:57.965  INFO 20502 --- [main] p.j.PactVerificationStateChangeExtension : Invoking state change method 'courses exist':TEARDOWN
+2026-12-26 15:30:57.999  INFO 20502 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26 15:30:58.000  INFO 20502 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-26 15:30:58.007  INFO 20502 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.
+2026-12-26 15:31:03.958  INFO 20008 --- [SpringApplicationShutdownHook] j.LocalContainerEntityManagerFactoryBean : Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-12-26 15:31:03.959  INFO 20008 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown initiated...
+2026-12-26 15:31:03.965  INFO 20008 --- [SpringApplicationShutdownHook] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Shutdown completed.

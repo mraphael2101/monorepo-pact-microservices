@@ -146,8 +146,8 @@ public class LibraryController {
         productPrices.setBooksPrice(250);
 
         long sum = 0;
-        for (int i = 0; i < getAllCoursesDetails().length; i++) {
-            sum = sum + getAllCoursesDetails()[i].getPrice();
+        for (AllCourseDetails course : getAllCoursesDetails()) {
+            sum += course.getPrice();
         }
 
         productPrices.setCoursesPrice(sum);

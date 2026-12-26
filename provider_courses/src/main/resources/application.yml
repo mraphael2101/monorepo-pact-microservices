@@ -1,6 +1,1 @@
-pactbroker:
-  host: https://qaclickacademy.pactflow.io
-  port: ""
-  auth:
-    username: chvenkatesha6@gmail.com
-    password: Telangana!12
+# The local example loads its contract from a file, not a Pact Broker.

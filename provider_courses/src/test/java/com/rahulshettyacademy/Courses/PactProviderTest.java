@@ -19,9 +19,7 @@ import au.com.dius.pact.provider.junit5.PactVerificationInvocationContextProvide
 import au.com.dius.pact.provider.junitsupport.Provider;
 import au.com.dius.pact.provider.junitsupport.State;
 import au.com.dius.pact.provider.junitsupport.StateChangeAction;
-import au.com.dius.pact.provider.junitsupport.loader.PactBroker;
 import au.com.dius.pact.provider.junitsupport.loader.PactFolder;
-import au.com.dius.pact.provider.junitsupport.loader.PactBrokerAuth;
 
 @SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.RANDOM_PORT) // Starts the real provider server on a random port
 @Provider("CoursesCatalogue") // Must match the name of the provider in the contract
@@ -92,13 +90,7 @@ public class PactProviderTest {
     public void coursesExistTearDown() {
     }
 
-    /* Final step: In the setup method for Appium, a test record is inserted.
-       The teardown method is used to clean up the Appium state.
-
-        Example scenarios:
-         - GET /getCourseName/Appium -> Returns: {name: "appium", id: "", price: ""}.
-         - GET /getCourseName/Appium -> Returns: {msg: "course does not exist"} when the course is absent.
-    */
+    // The present state relies on the seeded Appium record.
     @State(value = "Course Appium exist", action = StateChangeAction.SETUP)
     public void appiumCourseExistSetup() {}
 

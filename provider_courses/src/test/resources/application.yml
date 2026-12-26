@@ -1,5 +1,1 @@
-pactbroker:
-  host: https://qaclickacademy.pactflow.io
-  auth:
-    username: chvenkatesha6@gmail.com
-    password: Telangana!12
+# The provider test loads its contract from a local folder.
